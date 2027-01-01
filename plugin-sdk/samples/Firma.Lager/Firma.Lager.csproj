@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- SHK Pro brings its own libraries. Only "dotnet ef" needs all of them, see "Eigene Tabellen" in the guide. -->
+    <SdkAssets Condition="'$(PluginMigration)' != 'true'">runtime;native</SdkAssets>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="ShkPro.PluginSdk" Version="3.0.1" ExcludeAssets="$(SdkAssets)" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="11.0.1" PrivateAssets="all" Condition="'$(PluginMigration)' == 'true'" />
+  </ItemGroup>
+</Project>

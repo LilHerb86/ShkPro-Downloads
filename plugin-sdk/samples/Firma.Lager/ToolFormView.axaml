@@ -1,0 +1,18 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:controls="using:ShkPro.Ui.Controls"
+             xmlns:sdk="using:ShkPro.Plugins.Sdk.Controls"
+             xmlns:local="using:Firma.Lager"
+             x:Class="Firma.Lager.ToolFormView"
+             x:DataType="local:ToolFormViewModel">
+  <sdk:FormLayout>
+    <StackPanel Classes="form" Classes.readonly="{Binding IsReadOnly}">
+      <controls:FormField Label="Name">
+        <TextBox Text="{Binding Name}" controls:InitialFocus.IsEnabled="True" />
+      </controls:FormField>
+      <controls:FormField Label="Lagerort">
+        <TextBox Text="{Binding Place}" />
+      </controls:FormField>
+    </StackPanel>
+  </sdk:FormLayout>
+</UserControl>

@@ -1,0 +1,9 @@
+{
+  "id": "Firma.Lager",
+  "name": "Lager",
+  "version": "1.0.0",
+  "apiVersion": "3.0",
+  "assembly": "Firma.Lager.dll",
+  "vendor": "Firma GmbH",
+  "description": "Beispiel: verwaltet Werkzeuge und ihren Lagerort."
+}
