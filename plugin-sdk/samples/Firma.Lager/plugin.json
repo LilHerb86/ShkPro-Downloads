@@ -2,7 +2,7 @@
   "id": "Firma.Lager",
   "name": "Lager",
   "version": "1.0.0",
-  "apiVersion": "3.1",
+  "apiVersion": "3.2",
   "assembly": "Firma.Lager.dll",
   "vendor": "Firma GmbH",
   "description": "Beispiel: verwaltet Werkzeuge und ihren Lagerort."

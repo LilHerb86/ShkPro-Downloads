@@ -7,7 +7,7 @@
     <SdkAssets Condition="'$(PluginMigration)' != 'true'">runtime;native</SdkAssets>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="ShkPro.PluginSdk" Version="3.1.0" ExcludeAssets="$(SdkAssets)" />
+    <PackageReference Include="ShkPro.PluginSdk" Version="3.2.1" ExcludeAssets="$(SdkAssets)" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="11.0.1" PrivateAssets="all" Condition="'$(PluginMigration)' == 'true'" />
   </ItemGroup>
 </Project>
